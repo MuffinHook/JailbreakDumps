@@ -1,0 +1,5 @@
+return {
+    EVENT_ENABLE = 0,
+    EVENT_DISABLE = 1,
+    EVENT_UPDATE_ANGLE_DISTANCE = 2
+}
