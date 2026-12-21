@@ -9,5 +9,8 @@
   "totalSeconds": 0.1584535000147298,
   "userId": 12238599846,
   "blobsPerFile": 2000,
-  "failed": 0
+  "failed": 0,
+  "hashes": 206,
+  "hashesUnnamed": 0,
+  "hashesFailed": 0
 }
