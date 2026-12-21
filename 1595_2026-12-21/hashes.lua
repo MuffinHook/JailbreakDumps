@@ -1,4 +1,3 @@
--- Jailbreak network hashes for PlaceVersion 1595, read from this folder's decompiled source.
 return {
     ActivateMuseumLasers = "oiari2a9", -- server -> client
     AddTrain = "mlerswov", -- server -> client
