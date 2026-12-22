@@ -1,0 +1,52 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local requireValidIndexAndFreeze = require(ReplicatedStorage.Std.TableUtils).requireValidIndexAndFreeze
+local RadioConsts = {}
+
+RadioConsts.MAX_ASSET_ID = 9007199254740992
+RadioConsts.CROSSFADE = 4
+RadioConsts.PAUSE_FADE = 0.3
+RadioConsts.LOAD_TIMEOUT = 8
+RadioConsts.RESYNC_INTERVAL = 2
+RadioConsts.RESYNC_THRESHOLD = 0.25
+RadioConsts.HOST_DUCK_LEVEL = 0.25
+RadioConsts.HOST_DUCK_TIME = 0.6
+RadioConsts.HOST_OUTRO = 3
+RadioConsts.HOST_EDGE_FADE = 0.15
+RadioConsts.HOST_OVERLAP = 1.5
+RadioConsts.HOST_VOLUME = 1
+RadioConsts.MAX_HOST_VOLUME = 3
+RadioConsts.MANUAL_FADE = 0
+RadioConsts.JOIN_FADE = 1
+RadioConsts.JOIN_GRACE = 1
+RadioConsts.SCHEDULE_AHEAD = 3
+RadioConsts.INTRO_LEAD = 0.3
+RadioConsts.HOST_LINE_SPACING = 20
+RadioConsts.MIN_TRACK_SECONDS = 10
+RadioConsts.MAX_TRACK_SECONDS = 900
+RadioConsts.MAX_SCHEDULE_AHEAD = 20
+RadioConsts.DEFAULT_VOLUME = 0.6
+RadioConsts.DEFAULT_BASS = 0.5
+RadioConsts.MAX_VOLUME = 1
+RadioConsts.BASS_LOW_RANGE = 10
+RadioConsts.BASS_MID_RANGE = 3
+RadioConsts.BASS_HIGH_RANGE = 3
+RadioConsts.LIMITER_MAX_LEVEL = -6
+RadioConsts.CUSTOM_REMOTE_NAME = "RadioCustomRemote"
+RadioConsts.MAX_CUSTOM_TRACKS = 50
+RadioConsts.SOURCE_TAG = "RadioSource"
+RadioConsts.STATE_ATTR = "RadioState"
+RadioConsts.CONTROLLER_ATTR = "RadioController"
+RadioConsts.SOURCE_REMOTE_NAME = "RadioSourceRemote"
+RadioConsts.SEND_INTERVAL = 0.5
+RadioConsts.HEAR_RANGE = 200
+RadioConsts.MAX_HEARD = 4
+RadioConsts.BINDER_INTERVAL = 0.25
+RadioConsts.EMITTER_ATTENUATION = {
+    [0] = 1,
+    [15] = 1,
+    [60] = 0.45,
+    [110] = 0.15,
+    [150] = 0
+}
+
+return requireValidIndexAndFreeze(RadioConsts)

@@ -1,0 +1,16 @@
+{
+  "placeVersion": 1596,
+  "savedDate": "2026-12-23",
+  "savedAt": "2026-12-23 03:53:41 +11:00",
+  "grabSeconds": 0.2028709000442177,
+  "dumpedAt": 1797958421,
+  "scripts": 1691,
+  "uniqueBytecode": 1582,
+  "totalSeconds": 0.224167300038971,
+  "userId": 12230969935,
+  "blobsPerFile": 2000,
+  "failed": 0,
+  "hashes": 200,
+  "hashesUnnamed": 3,
+  "hashesFailed": 0
+}
